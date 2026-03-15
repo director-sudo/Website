@@ -11,6 +11,7 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import ChatWidget from "./components/ChatWidget";
 import Home from "./pages/Home";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 function Router() {
   return (
@@ -30,6 +31,7 @@ function App() {
           <Toaster position="top-right" richColors />
           <ChatWidget />
           <Router />
+          <SpeedInsights />
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>
